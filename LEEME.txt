@@ -1,0 +1,14 @@
+REGISTRO DE COMPRAS - Proyecto Android Studio
+
+1. Descomprimir el ZIP en una carpeta de la PC.
+2. Abrir Android Studio > Open > seleccionar carpeta RegistroDeCompras.
+3. Esperar a que termine Gradle Sync (requiere Internet para descargar dependencias).
+4. Menú Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Buscar app/build/outputs/apk/debug/app-debug.apk.
+
+Incluye cámara, selección de galería, OCR ML Kit en español/latín,
+corrección manual, compras acumuladas, pago e historial local.
+Los datos quedan en almacenamiento privado de la app.
+
+Estado: código preparado; NO compilado ni probado en dispositivo.
+Requiere Android Studio con SDK 35, JDK 17 y conexión a Internet para la primera sincronización.
